@@ -91,4 +91,8 @@ for showing your broader GitHub activity alongside your verified track record.
 
 ---
 
-*Built by [TechMonster](https://techmonster.dev) · Issues and PRs welcome*
+Built by **TechMonster** — a coaching program where developers build real projects across tracks spanning frontend, backend, full-stack, AI, and more. Every submission gets AI code review, and developers have to explain their own work before anything counts as done. No shortcuts, no generated code nobody understands. → https://techmonster.dev
+
+---
+
+*Issues welcome*
